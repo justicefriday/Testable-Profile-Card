@@ -24,7 +24,7 @@ const ProfileCard = () => {
 
       <figure>
         <img
-          src="https://i.pravatar.cc/150?img=3"
+          src="https://randomuser.me/api/portraits/men/32.jpg"
           alt="Profile picture of Justice Friday"
           data-testid="test-user-avatar"
         />
