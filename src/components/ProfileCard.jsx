@@ -17,14 +17,14 @@ const ProfileCard = () => {
   <article className="profile-card" data-testid="test-profile-card">
 
     <header>
-      <h2 data-testid="test-user-name">Friday Udo Justice</h2>
+      <h2 data-testid="test-user-name" >Friday Udo Justice</h2>
     </header>
 
     <div className="top-section">
 
       <figure>
         <img
-          src="https://via.placeholder.com/120"
+          src="https://i.pravatar.cc/150?img=3"
           alt="Profile picture of Justice Friday"
           data-testid="test-user-avatar"
         />
@@ -85,3 +85,6 @@ const ProfileCard = () => {
 }
 
 export default ProfileCard
+
+
+

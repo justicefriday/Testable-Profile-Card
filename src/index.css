@@ -1,0 +1,188 @@
+:root {
+  --color-bg: #0d1117;
+  --color-card: #161b22;
+  --color-card-border: #30363d;
+  --color-surface: #1c2128;
+  --color-text: #e6edf3;
+  --color-text-muted: #7d8590;
+  --color-accent-teal: #2dd4bf;
+  --color-accent-pink: #f472b6;
+  --color-time: #fbbf24;
+ --color-h2: #e7ad18;
+
+  --color-hobby-bg: rgba(45, 212, 191, 0.12);
+  --color-hobby-border: rgba(45, 212, 191, 0.35);
+  --color-hobby-text: #2dd4bf;
+
+  --color-dislike-bg: rgba(244, 114, 182, 0.12);
+  --color-dislike-border: rgba(244, 114, 182, 0.35);
+  --color-dislike-text: #f472b6;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, Arial, sans-serif;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  margin: 0;
+}
+
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* the card */
+.profile-card {
+  width: 100%;
+  max-width: 720px;
+  background: var(--color-card);
+  border: 1px solid var(--color-card-border);
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* the Heaader */
+header h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: var( --color-h2);
+}
+
+
+.top-section {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+/* AVater*/
+figure {
+  flex-shrink: 0;
+  text-align: center;
+}
+
+figure img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--color-accent-teal);
+}
+
+figure figcaption {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+/* BIO */
+.bio {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}
+
+/* Time */
+.time {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--color-time);
+  font-weight: 500;
+}
+
+/* Socials */
+nav ul {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+   list-style: none;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  background: var(--color-surface);
+  color: var(--color-text);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  border: 1px solid var(--color-card-border);
+  transition: 0.2s ease;
+}
+
+nav a:hover {
+  border-color: var(--color-accent-teal);
+  color: var(--color-accent-teal);
+}
+
+nav a:focus {
+  outline: 2px solid var(--color-accent-teal);
+}
+
+/* Sections*/
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.section h3 {
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+/* Lists */
+.section ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+}
+
+/* Hobbies */
+.section ul[data-testid="test-user-hobbies"] li {
+  background: var(--color-hobby-bg);
+  border: 1px solid var(--color-hobby-border);
+  color: var(--color-hobby-text);
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  
+}
+
+/* Dislikes */
+.section ul[data-testid="test-user-dislikes"] li {
+  background: var(--color-dislike-bg);
+  border: 1px solid var(--color-dislike-border);
+  color: var(--color-dislike-text);
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* Responsiveness */
+@media (max-width: 600px) {
+  .top-section {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (min-width: 768px) {
+  .profile-card {
+    padding: 24px;
+  }
+}

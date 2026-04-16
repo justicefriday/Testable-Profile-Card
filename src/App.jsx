@@ -2,7 +2,7 @@ import React from 'react'
 import ProfileCard from './components/ProfileCard'
 const App = () => {
   return (
-    <div>
+    <div className ='container'>
       <ProfileCard />
     </div>
   )
