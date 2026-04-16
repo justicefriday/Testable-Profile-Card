@@ -1,55 +1,77 @@
 # Testable Profile Card (Stage 1B)
 
-This project is a responsive and accessible Profile Card built using React. It displays user information including name, bio, avatar, social links, hobbies, and dislikes.
+A responsive and accessible Profile Card built with React. This project focuses on semantic HTML, accessibility best practices, and testability using `data-testid` attributes.
 
----
+
+
+## Live Demo  
+https://testable-profile-card-sand.vercel.app/
+
+##  GitHub Repository  
+https://github.com/justicefriday/Testable-Profile-Card
+
 
 ## Overview
 
-The Profile Card is designed to follow semantic HTML structure, accessibility best practices, and responsive design principles while ensuring all elements are testable using `data-testid`.
+This Profile Card displays user information such as name, biography, avatar, social links, hobbies, and dislikes. It is designed to be fully responsive, accessible, and easily testable for automated checks.
 
 ##  Features
-- User name display
+
+- Displays user name
 - Short biography section
 - Live updating current time (milliseconds)
-- Avatar image with proper alt text
+- Avatar image with proper `alt` text
 - Social links (Twitter, GitHub, LinkedIn)
 - Hobbies list
 - Dislikes list
 - Fully responsive layout
 - Clean dark-themed UI
 
-##  Time Handling
-- Displays current time using `Date.now()`
+## Time Handling
+
+- Uses `Date.now()` to display current time in milliseconds
 - Updates every second using `setInterval`
-- Wrapped with `aria-live="polite"` for accessibility
+- Wrapped with `aria-live="polite"` for accessibility support
 
-## Structure & Semantics
+##  Structure & Semantics
 
-- `<article>` for the card container
-- `<header>` for the name
-- `<figure>` for avatar and caption
-- `<nav>` for social links
-- `<section>` for hobbies and dislikes
-- `<ul>` and `<li>` for lists
+The project uses proper semantic HTML elements:
 
-##  Accessibility
-- Meaningful `alt` text for avatar
-- Keyboard navigable links
-- Visible focus styles
-- `aria-live` used for dynamic time updates
-- Proper semantic HTML elements
+- `<article>` — main card container  
+- `<header>` — user name  
+- `<figure>` — avatar and caption  
+- `<nav>` — social links  
+- `<section>` — hobbies and dislikes  
+- `<ul>` and `<li>` — structured lists  
+
+## Accessibility
+
+- Meaningful `alt` text for avatar image  
+- Keyboard-accessible links  
+- Visible focus styles for navigation  
+- `aria-live="polite"` for dynamic time updates  
+- Semantic HTML for better screen reader support  
+- Color contrast designed to meet WCAG AA standards  
 
 ##  Responsiveness
-- Mobile-first design
-- Stacks vertically on small screens
-- Side-by-side layout on larger screens
-- Handles long content without breaking layout
 
-##  Technologies Used
+- Mobile-first design  
+- Stacked layout on small screens  
+- Flexible layout on larger screens  
+- Handles long content without breaking layout  
+
+
+
+## Technologies Used
 
 - React (Vite)
 - CSS3 (Flexbox)
 - JavaScript (Hooks: `useState`, `useEffect`)
 
+##  Getting Started
 
+To run this project locally:
+
+1. Clone the repository:
+```bash
+git clone https://github.com/justicefriday/Testable-Profile-Card.git
